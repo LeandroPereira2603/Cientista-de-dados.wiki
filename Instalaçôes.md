@@ -1,4 +1,4 @@
-# InstalaÇoes
+# Instalaçoes
 
 ## Software Anaconda :
 * [Site: oficial Anaconda ](https://www.anaconda.com/download)
