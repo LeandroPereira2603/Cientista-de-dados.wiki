@@ -14,3 +14,10 @@ conda create -n ambiente-teste3 python=3.9
 conda activate ambiente-teste3
 
 ```
+<p> instalar o jupter </p>
+
+```
+
+conda install jupter
+
+```
