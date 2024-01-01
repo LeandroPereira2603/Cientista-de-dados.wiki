@@ -1,8 +1,8 @@
-# Anaconda 
+# InstalaÇoes
 
-## software prompt de comando 
+## Software Anaconda :
 * [Site: oficial Anaconda ](https://www.anaconda.com/download)
-## Instalando componentes do pyhon no prompt de comando anaconda 
+### Instalando componentes do python no prompt de comando Anaconda . 
 
 ```
 conda create -n ambiente-teste3 python=3.9
