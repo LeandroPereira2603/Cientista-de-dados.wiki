@@ -8,3 +8,9 @@
 conda create -n ambiente-teste3 python=3.9
 
 ```
+<p> para ativar </p>
+
+```
+conda activate ambiente-teste3
+
+```
